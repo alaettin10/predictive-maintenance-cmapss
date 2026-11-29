@@ -1,7 +1,10 @@
 numpy
 pandas
-matplotlib
-seaborn
 scikit-learn
 xgboost
-jupyter
+joblib
+fastapi
+uvicorn
+pydantic
+matplotlib
+seaborn
