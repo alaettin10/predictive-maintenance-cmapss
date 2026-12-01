@@ -386,8 +386,9 @@ predictive-maintenance-cmapss/
 ### 1. Clone Repository
 
 ```bash
-git clone <https://github.com/alaettin10/predictive-maintenance-cmapss.git>
+git clone https://github.com/alaettin10/predictive-maintenance-cmapss.git
 cd predictive-maintenance-cmapss
+python -m venv .venv
 ```
 
 ### 2. Create Virtual Environment
